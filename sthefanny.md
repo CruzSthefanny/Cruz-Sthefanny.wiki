@@ -27,6 +27,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Manter posse das chaves    | Incluir, remover ou atualizar informações sobre a posse das chaves.|
 
 # 3. Visão Lógica
+![sthe2 (1)](https://github.com/user-attachments/assets/11d1a310-52d0-448e-a683-6ef43d8fc6cf)
+
 
 ## 3.1 Classe
 
