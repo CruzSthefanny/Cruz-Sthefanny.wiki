@@ -42,5 +42,25 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 | Responder | Encaminhar |
 |-----------|------------|
 
+### 3.2.2 Lógica das Responsabilidades 
+**Classe**: Posse
+**Responsabilidade**: cadastrar() - Cadastrar  a posse de uma chave
+para um usuário.
+- Verificar se o usuário(matrícula) existe.
+- Criar objeto usuário
+- Verificar  se a chave(código) existe.
+- Criar Objetivo usuário
+- Verificar se a chave  está disponível.
+- Verificar se o usuário tem autorização
+- Add data de entrega da chave.
+- mudar a chave para indisponível.
 
 
+** Responsabilidade**: devolver() - Retirar a posse da chave de  um usuario.
+- pesquisar  a posse da chave.
+- data e hora da devolução da chave.
+- mudar a status da posse da chave para disponível
+- pesquisar quem autorizou a posse da chave.
+- se a chave existe.
+
+-
