@@ -34,7 +34,7 @@ CruzSthefanny
 ## 3.1 Classe
 
 ## 3.2 Colaboração entre Classes
-O objetivo deste tópico é apresentarCruzSthefanny as principais colaborações entre as classes para executar suas funções dentro do sistema.
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 
 ### 3.2.1 Cartão
 ![Captura de tela de 2024-08-20 16-13-36](https://github.com/user-attachments/assets/ea4e151f-30d6-48c5-a9c8-e79a6a26f320)
