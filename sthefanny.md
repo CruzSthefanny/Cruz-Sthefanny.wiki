@@ -64,4 +64,3 @@ CruzSthefanny
 - pesquisar quem autorizou a posse da chave.
 - se a chave existe.
 
--
