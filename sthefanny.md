@@ -15,7 +15,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Usuário   | É o perfil comum de acesso ao sistema: alunos e terceirizados.             |
 | Servidor  | Docentes e Técnicos Administrativos.                                        |
 | Vigilante | Perfil responsável por gerenciar posse das chaves.                          |
-CruzSthefanny
+
 ## 2.2 Descrições de Casos de Uso
 | Caso de Uso                | Descrição                                                         |
 |----------------------------|-------------------------------------------------------------------|
@@ -43,24 +43,51 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 | Responder | Encaminhar |
 |-----------|------------|
 
-### 3.2.2 Lógica das Responsabilidades 
+### 3.2.2 Lógi**Responsabilidade**: notificar()- notificar se a posse da chave.ca das Responsabilidades 
 **Classe**: Posse
+
 **Responsabilidade**: cadastrar() - Cadastrar  a posse de uma chave
-para um usuário.CruzSthefanny
+para um usuário.
 - Verificar se o usuário(matrícula) existe.
 - Criar objeto usuário
 - Verificar  se a chave(código) existe.
 - Criar Objetivo usuário
 - Verificar se a chave  está disponível.
 - Verificar se o usuário tem autorização
+- Validar usuário com senha
 - Add data de entrega da chave.
 - mudar a chave para indisponível.
 
-CruzSthefanny
-** Responsabilidade**: devolver() - Retirar a posse da chave de  um usuario.
+
+**Responsabilidade**: devolver() - Retirar a posse da chave de  um usuario.
 - pesquisar  a posse da chave.
 - data e hora da devolução da chave.
-- mudar a status da posse da chave para disponível
+- mudar o status da posse da chave para disponível
 - pesquisar quem autorizou a posse da chave.
 - se a chave existe.
+
+**Responsabilidade**: pesquisar()- pesquisar a posse da chave.
+- verifica se existe uma posse registrada com essa chave.
+- recebe a instância da chave.
+- retorna a posse correspondente ou nulo se não encontrar.
+- Exibir dados do usuário que está com a chave.
+
+**Responsabilidade**: emAberto()- verificar se está em aberto a posse da chave.
+- procura por posse que não tem uma data de devolução registrada.
+- retornar uma lista com todos as posses em aberto.
+- Filtrar as posses que não tem data de devolução registrada.
+- Exibir os dados da Chave que está de posse do usuário.
+
+**Responsabilidade**: notificar()- notificar se a posse da chave.
+-  verificar todas as posses  em aberto.
+- compara a data atual com o limite de devolução.
+- notificar os usuários   das posses que estão proximas ou que ultapassaram o limite.
+
+**Responsabilidade**: transferir()- transferir a posse de uma chave para outro usuário.
+- certificar-se  de que a chave está  sob posse de um usuário.
+- garantir a transferência posse da chave para o usuário.
+- alterar a posse da chave para o novo usuário.
+- informar o novo usuário sobre a posse da chave, e informar o usuário anterior sobre a transferência se necessário.
+
+
 
